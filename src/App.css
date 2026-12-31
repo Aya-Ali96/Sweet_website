@@ -1,0 +1,52 @@
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 50px;
+  background-color:  #F8E1E5;
+  color: #57372f;
+}
+
+nav h2 {
+  font-size: 30px;
+  color: hsl(354, 40%, 63%);
+}
+
+nav ul {
+  display: flex;
+  gap: 30px;
+  list-style: none;
+  margin: 0 auto;
+  padding: 0;
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+nav ul li {
+  cursor: pointer;
+}
+
+body {
+  background-color: #fff8f5;
+}
+
+.cupcake-icon {
+  width: 65px;
+  height: 65px;
+  flex-shrink: 0;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo h2 {
+  font-family: cursive;
+  font-size: 38px;
+  color: #c95f78;
+  margin: 0;
+  font-style: italic;
+}

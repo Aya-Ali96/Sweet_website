@@ -1,0 +1,110 @@
+
+.message-success-page {
+  min-height: 100vh;
+  padding: 50px 7%;
+  background-color: #fff8f5;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.message-success-page::before {
+  content: "";
+  position: absolute;
+  top: -80px;
+  left: -80px;
+  width: 300px;
+  height: 200px;
+  background: #F8E1E5;
+  border-radius: 50%;
+  opacity: 0.8;
+}
+
+.message-success-page::after {
+  content: "";
+  position: absolute;
+  right: -100px;
+  bottom: -100px;
+  width: 350px;
+  height: 200px;
+  background: #F8E1E5;
+  border-radius: 50%;
+  opacity: 0.8;
+}
+
+.message-success-card {
+  width: 100%;
+  max-width: 600px;
+  padding: 55px 35px;
+  background: #fffafa;
+  border-radius: 30px;
+  box-shadow: 0 8px 20px rgba(130, 75, 75, 0.12);
+  text-align: center;
+  position: relative;
+  z-index: 1;
+}
+
+.message-success-icon {
+  width: 85px;
+  height: 85px;
+  margin: 0 auto 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 50%;
+  background: #F8E1E5;
+  color: #c95f78;
+  font-size: 50px;
+  font-weight: bold;
+}
+
+.message-success-card h1 {
+  font-family: cursive;
+  font-size: 50px;
+  color: #57372f;
+  margin: 10px 0;
+}
+
+.message-success-card h2 {
+  color: #c95f78;
+  font-size: 21px;
+  margin: 15px 0;
+}
+
+.message-success-card p {
+  color: #70463c;
+  font-size: 17px;
+  line-height: 1.8;
+  margin-bottom: 30px;
+}
+
+.message-home-btn {
+  display: inline-block;
+  background: #c95f78;
+  color: white;
+  padding: 13px 30px;
+  border-radius: 30px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.message-home-btn:hover {
+  background: #a94761;
+  transform: translateY(-3px);
+}
+
+@media (max-width: 600px) {
+  .message-success-card {
+    padding: 40px 20px;
+  }
+
+  .message-success-card h1 {
+    font-size: 40px;
+  }
+
+  .message-success-card h2 {
+    font-size: 18px;
+  }
+}
